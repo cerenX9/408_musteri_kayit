@@ -1,11 +1,12 @@
-# Müşteri Sipariş Takip Sistemi (`408odev`)
+# Müşteri Sipariş Takip Sistemi (`musteri`)
 
 `Queue`, `Event` ve `Dictionary` konularını kapsayan **tek kod dosyalık** sade bir .NET 9 C# konsol uygulamasıdır.
 
 ## Proje Dosyaları
 
 - [Program.cs](Program.cs) — Sipariş modeli, `Dictionary` ve `Queue` tabanlı yönetim sınıfı, `event` bildirimi ve konsol menüsü
-- [408odev.csproj](408odev.csproj) — .NET 9 konsol proje yapılandırması
+- [musteri.csproj](musteri.csproj) — .NET 9 konsol proje yapılandırması
+- [musteri.sln](musteri.sln) — Visual Studio çözüm (solution) dosyası
 
 ---
 
@@ -87,9 +88,9 @@ Uygulamanın başlangıç noktasıdır ve kullanıcı ile konsol üzerinden ilet
 
 ## Çalıştırma
 
-Terminalden proje klasörüne girip çalıştırabilirsiniz:
+Visual Studio 2022 ile [musteri.sln](musteri.sln) dosyasını açıp **F5** (veya üstteki yeşil **musteri ▶** tuşu) ile çalıştırabilir, ya da terminalden proje klasörüne girip başlatabilirsiniz:
 
 ```powershell
-cd 408odev
+cd musteri
 dotnet run
 ```
